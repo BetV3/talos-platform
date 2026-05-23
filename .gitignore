@@ -27,3 +27,5 @@ crash.log
 !.env.example
 *.swp
 *.swo
+
+PHASE0.md

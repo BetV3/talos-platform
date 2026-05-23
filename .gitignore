@@ -1,0 +1,29 @@
+# Talos generated machine configs and secrets — never commit plaintext.
+talos/*/generated/
+talos/*/secrets/
+*.talosconfig
+talosconfig
+kubeconfig
+*.kubeconfig
+
+# SOPS / age private keys
+*.agekey
+age.key
+key.txt
+
+# Terraform / OpenTofu
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+.terraform.lock.hcl
+
+# Local tooling
+.DS_Store
+.env
+.env.*
+!.env.example
+*.swp
+*.swo

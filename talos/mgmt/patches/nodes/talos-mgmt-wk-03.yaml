@@ -1,0 +1,11 @@
+machine:
+  network:
+    hostname: talos-mgmt-wk-03
+    interfaces:
+      - deviceSelector:
+          physical: true
+        addresses:
+          - 10.110.0.23/24
+        routes:
+          - network: 0.0.0.0/0
+            gateway: 10.110.0.1

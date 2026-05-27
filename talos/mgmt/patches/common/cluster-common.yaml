@@ -1,0 +1,8 @@
+cluster:
+  network:
+    cni:
+      name: none
+    podSubnets:
+      - 172.20.0.0/16
+    serviceSubnets:
+      - 172.21.0.0/16
